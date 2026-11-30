@@ -1,0 +1,184 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            Install the buildx component to build images with BuildKit:
+            https://docs.docker.com/go/buildx/
+
+Sending build context to Docker daemon  7.168kB
+Step 1/8 : FROM ubuntu:24.04
+24.04: Pulling from library/ubuntu
+8e8df94085bf: Pulling fs layer
+0807a1a81786: Download complete
+8e8df94085bf: Download complete
+8e8df94085bf: Pull complete
+Digest: sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+Status: Downloaded newer image for ubuntu:24.04
+ ---> 562111b88caa
+Step 2/8 : RUN apt-get update  && apt-get install -y --no-install-recommends openssh-server  && rm -rf /var/lib/apt/lists/*
+ ---> Running in a68bb1cf0159
+Get:1 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+Get:2 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:5 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2316 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [19.3 MB]
+Get:7 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1573 kB]
+Get:8 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1531 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [55.6 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1808 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [331 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [117 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [61.7 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2427 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [2184 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1854 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [36.0 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+Fetched 34.3 MB in 6s (5962 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  adduser libbsd0 libcbor0.10 libedit2 libfido2-1 libgssapi-krb5-2
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libwrap0 openssh-client
+  openssh-sftp-server ucf
+Suggested packages:
+  liblocale-gettext-perl perl cron quota ecryptfs-utils krb5-doc krb5-user
+  keychain libpam-ssh monkeysphere ssh-askpass molly-guard ufw
+Recommended packages:
+  krb5-locales xauth default-logind | logind | libpam-systemd ncurses-term
+  ssh-import-id
+The following NEW packages will be installed:
+  adduser libbsd0 libcbor0.10 libedit2 libfido2-1 libgssapi-krb5-2
+  libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libwrap0 openssh-client
+  openssh-server openssh-sftp-server ucf
+0 upgraded, 15 newly installed, 0 to remove and 4 not upgraded.
+Need to get 2529 kB of archives.
+After this operation, 9322 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 adduser all 3.137ubuntu1 [101 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libbsd0 amd64 0.12.1-1build1.1 [41.2 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 libedit2 amd64 3.1-20230828-1build1 [97.6 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble/main amd64 libcbor0.10 amd64 0.10.2-1.2ubuntu2 [25.8 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble/main amd64 libfido2-1 amd64 1.14.0-1build3 [83.5 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5support0 amd64 1.20.1-6ubuntu2.12 [36.0 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libk5crypto3 amd64 1.20.1-6ubuntu2.12 [81.9 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble/main amd64 libkeyutils1 amd64 1.6.3-3build1 [9490 B]
+Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libkrb5-3 amd64 1.20.1-6ubuntu2.12 [348 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgssapi-krb5-2 amd64 1.20.1-6ubuntu2.12 [143 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 openssh-client amd64 1:9.6p1-3ubuntu13.20 [909 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 openssh-sftp-server amd64 1:9.6p1-3ubuntu13.20 [37.4 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble/main amd64 ucf all 3.0043+nmu1 [56.5 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble/main amd64 libwrap0 amd64 7.6.q-33 [47.9 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 openssh-server amd64 1:9.6p1-3ubuntu13.20 [512 kB]
+[91mdebconf: delaying package configuration, since apt-utils is not installed
+[0mFetched 2529 kB in 1s (3864 kB/s)
+Selecting previously unselected package adduser.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4381 files and directories currently installed.)
+Preparing to unpack .../adduser_3.137ubuntu1_all.deb ...
+Unpacking adduser (3.137ubuntu1) ...
+Setting up adduser (3.137ubuntu1) ...
+Selecting previously unselected package libbsd0:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4429 files and directories currently installed.)
+Preparing to unpack .../00-libbsd0_0.12.1-1build1.1_amd64.deb ...
+Unpacking libbsd0:amd64 (0.12.1-1build1.1) ...
+Selecting previously unselected package libedit2:amd64.
+Preparing to unpack .../01-libedit2_3.1-20230828-1build1_amd64.deb ...
+Unpacking libedit2:amd64 (3.1-20230828-1build1) ...
+Selecting previously unselected package libcbor0.10:amd64.
+Preparing to unpack .../02-libcbor0.10_0.10.2-1.2ubuntu2_amd64.deb ...
+Unpacking libcbor0.10:amd64 (0.10.2-1.2ubuntu2) ...
+Selecting previously unselected package libfido2-1:amd64.
+Preparing to unpack .../03-libfido2-1_1.14.0-1build3_amd64.deb ...
+Unpacking libfido2-1:amd64 (1.14.0-1build3) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../04-libkrb5support0_1.20.1-6ubuntu2.12_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../05-libk5crypto3_1.20.1-6ubuntu2.12_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../06-libkeyutils1_1.6.3-3build1_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.6.3-3build1) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../07-libkrb5-3_1.20.1-6ubuntu2.12_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../08-libgssapi-krb5-2_1.20.1-6ubuntu2.12_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.12) ...
+Selecting previously unselected package openssh-client.
+Preparing to unpack .../09-openssh-client_1%3a9.6p1-3ubuntu13.20_amd64.deb ...
+Unpacking openssh-client (1:9.6p1-3ubuntu13.20) ...
+Selecting previously unselected package openssh-sftp-server.
+Preparing to unpack .../10-openssh-sftp-server_1%3a9.6p1-3ubuntu13.20_amd64.deb ...
+Unpacking openssh-sftp-server (1:9.6p1-3ubuntu13.20) ...
+Selecting previously unselected package ucf.
+Preparing to unpack .../11-ucf_3.0043+nmu1_all.deb ...
+Moving old data out of the way
+Unpacking ucf (3.0043+nmu1) ...
+Selecting previously unselected package libwrap0:amd64.
+Preparing to unpack .../12-libwrap0_7.6.q-33_amd64.deb ...
+Unpacking libwrap0:amd64 (7.6.q-33) ...
+Selecting previously unselected package openssh-server.
+Preparing to unpack .../13-openssh-server_1%3a9.6p1-3ubuntu13.20_amd64.deb ...
+Unpacking openssh-server (1:9.6p1-3ubuntu13.20) ...
+Setting up libkeyutils1:amd64 (1.6.3-3build1) ...
+Setting up libcbor0.10:amd64 (0.10.2-1.2ubuntu2) ...
+Setting up libkrb5support0:amd64 (1.20.1-6ubuntu2.12) ...
+Setting up libwrap0:amd64 (7.6.q-33) ...
+Setting up ucf (3.0043+nmu1) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.38.2 /usr/local/share/perl/5.38.2 /usr/lib/x86_64-linux-gnu/perl5/5.38 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.38 /usr/share/perl/5.38 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+debconf: falling back to frontend: Teletype
+Setting up libk5crypto3:amd64 (1.20.1-6ubuntu2.12) ...
+Setting up libkrb5-3:amd64 (1.20.1-6ubuntu2.12) ...
+Setting up libfido2-1:amd64 (1.14.0-1build3) ...
+Setting up libbsd0:amd64 (0.12.1-1build1.1) ...
+Setting up libedit2:amd64 (3.1-20230828-1build1) ...
+Setting up libgssapi-krb5-2:amd64 (1.20.1-6ubuntu2.12) ...
+Setting up openssh-client (1:9.6p1-3ubuntu13.20) ...
+Setting up openssh-sftp-server (1:9.6p1-3ubuntu13.20) ...
+Setting up openssh-server (1:9.6p1-3ubuntu13.20) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.38.2 /usr/local/share/perl/5.38.2 /usr/lib/x86_64-linux-gnu/perl5/5.38 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.38 /usr/share/perl/5.38 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+debconf: falling back to frontend: Teletype
+
+Creating config file /etc/ssh/sshd_config with new version
+Creating SSH2 RSA key; this may take some time ...
+3072 SHA256:mdBTyUwAZIe8fCPmypLjyfqJonN4eEwpRsbrHKZ4vQk root@a68bb1cf0159 (RSA)
+Creating SSH2 ECDSA key; this may take some time ...
+256 SHA256:XvpVMR44qQV6d8iTyP0IIUr7YX8MavuknVamwP2z8tM root@a68bb1cf0159 (ECDSA)
+Creating SSH2 ED25519 key; this may take some time ...
+256 SHA256:KtnlC71VwpJTj3uCj2h5mOmXXrnswWG1S+J0FbaMGGE root@a68bb1cf0159 (ED25519)
+invoke-rc.d: could not determine current runlevel
+invoke-rc.d: policy-rc.d denied execution of start.
+Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
+ ---> Removed intermediate container a68bb1cf0159
+ ---> a59a2edc40c7
+Step 3/8 : RUN useradd -M -d /home/backupuser -s /usr/sbin/nologin backupuser  && usermod -p '*' backupuser  && mkdir -p /home/backupuser/incoming /run/sshd  && chown root:backupuser /home/backupuser && chmod 750 /home/backupuser  && chown backupuser:backupuser /home/backupuser/incoming  && chmod 700 /home/backupuser/incoming
+ ---> Running in 9739d4e99bdd
+ ---> Removed intermediate container 9739d4e99bdd
+ ---> 67e8090b9a57
+Step 4/8 : COPY sshd_config /etc/ssh/sshd_config
+ ---> 94985ae080b3
+Step 5/8 : COPY entrypoint.sh /usr/local/bin/entrypoint.sh
+ ---> 3efef46427c0
+Step 6/8 : RUN chmod 755 /usr/local/bin/entrypoint.sh
+ ---> Running in 9b57ff219875
+ ---> Removed intermediate container 9b57ff219875
+ ---> 4c586910a84d
+Step 7/8 : EXPOSE 22
+ ---> Running in 61e92e0ce606
+ ---> Removed intermediate container 61e92e0ce606
+ ---> 386f0c988cc5
+Step 8/8 : ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
+ ---> Running in 1078a7ce06e0
+ ---> Removed intermediate container 1078a7ce06e0
+ ---> 28cf65dcfd3b
+Successfully built 28cf65dcfd3b
+Successfully tagged backup-sftp:1.0

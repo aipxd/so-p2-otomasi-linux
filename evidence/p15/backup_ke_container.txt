@@ -1,0 +1,4 @@
+[2026-11-30 14:40:03] [INFO] Script dimulai
+[2026-11-30 14:40:03] [INFO] Konfigurasi dimuat dari config/backup.conf
+[2026-11-30 14:40:03] [ERROR] Folder sumber tidak ditemukan: /home/USERNAME/data
+exit: 2

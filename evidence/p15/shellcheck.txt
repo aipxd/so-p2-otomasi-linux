@@ -1,0 +1,50 @@
+
+In run_pipeline.sh line 55:
+    archive=$(ls -t "$dest"/*.tar.gz 2>/dev/null | head -n 1)
+              ^-- SC2012 (info): Use find instead of ls to better handle non-alphanumeric filenames.
+
+
+In tests/run_tests_p15.sh line 55:
+    for i in $(seq 1 20); do
+    ^-^ SC2034 (warning): i appears unused. Verify use (or export if used externally).
+
+
+In tests/run_tests_p15.sh line 83:
+ARSIP=$(ls -t "$WORK"/hasil/*.tar.gz 2>/dev/null | head -n 1)
+        ^-- SC2012 (info): Use find instead of ls to better handle non-alphanumeric filenames.
+
+
+In tests/run_tests_p15.sh line 96:
+SEBELUM=$(ls "$WORK"/hasil/*.tar.gz | wc -l)
+          ^-----------------------^ SC2012 (info): Use find instead of ls to better handle non-alphanumeric filenames.
+
+
+In tests/run_tests_p15.sh line 98:
+SESUDAH=$(ls "$WORK"/hasil/*.tar.gz | wc -l)
+          ^-----------------------^ SC2012 (info): Use find instead of ls to better handle non-alphanumeric filenames.
+
+
+In tests/run_tests_p15.sh line 99:
+[ "$SEBELUM" -eq "$SESUDAH" ]; cek_bool I02b "Tidak ada arsip baru saat backup ditolak" $?
+                                                                                        ^-- SC2319 (warning): This $? refers to a condition, not a command. Assign to a variable to avoid it being overwritten.
+
+
+In tests/run_tests_p15.sh line 120:
+[ ! -f "$WORK/passwd_uji" ]; cek_bool A04 "NEGATIF: file di luar chroot tidak bisa diambil" $?
+                                                                                            ^-- SC2319 (warning): This $? refers to a condition, not a command. Assign to a variable to avoid it being overwritten.
+
+
+In tests/run_tests_p15.sh line 128:
+[ "$SEBELUM_R" = "$SESUDAH_R" ]; cek_bool P04 "Daftar arsip sama persis setelah container dibuat ulang" $?
+                                                                                                        ^-- SC2319 (warning): This $? refers to a condition, not a command. Assign to a variable to avoid it being overwritten.
+
+
+In tests/run_tests_p15.sh line 136:
+[ $? -ne 0 ]; cek_bool L02 "docker.sock tidak dipasang ke container" $?
+  ^-- SC2181 (style): Check exit code directly with e.g. 'if ! mycmd;', not indirectly with $?.
+
+For more information:
+  https://www.shellcheck.net/wiki/SC2034 -- i appears unused. Verify use (or ...
+  https://www.shellcheck.net/wiki/SC2319 -- This $? refers to a condition, no...
+  https://www.shellcheck.net/wiki/SC2012 -- Use find instead of ls to better ...
+shellcheck exit: 1

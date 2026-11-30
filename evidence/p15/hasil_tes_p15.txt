@@ -1,0 +1,31 @@
+===== MONITORING =====
+[PASS] [M01] POSITIF: layanan aktif dan disk di bawah batas (exit 0)
+[PASS] [M02] NEGATIF: layanan tidak aktif (exit 10)
+[FAIL] [M03] NEGATIF: disk melebihi batas (harapan 11, aktual 0)
+[PASS] [M04] NEGATIF: parameter batas tidak valid (exit 1)
+===== BACKUP + RESTORE =====
+[PASS] [I01] POSITIF INTEGRASI: monitor, backup, kirim, restore, verifikasi (exit 0)
+[PASS] [R01] POSITIF: restore dan diff sama dengan sumber (exit 0)
+[PASS] [R02] NEGATIF: arsip rusak (exit 2)
+[PASS] [R03] NEGATIF: arsip tidak ada (exit 2)
+[PASS] [R04] NEGATIF: isi hasil restore beda dengan sumber (exit 5)
+===== INTEGRASI: MONITORING MENOLAK BACKUP + RECOVERY =====
+[PASS] [I02] NEGATIF INTEGRASI: layanan mati, backup ditolak (exit 12)
+[PASS] [I02b] Tidak ada arsip baru saat backup ditolak
+[PASS] [I03] RECOVERY: layanan normal, pipeline berhasil lagi (exit 0)
+===== AKSES KE CONTAINER =====
+[PASS] [A01] NEGATIF: kunci tidak terdaftar di container (exit 8)
+[PASS] [A02] NEGATIF: login password ditolak (exit 255)
+[PASS] [A03] NEGATIF: perintah shell ditolak, hanya sftp (exit 1)
+[PASS] [A04] NEGATIF: file di luar chroot tidak bisa diambil
+===== PERSISTENSI =====
+[PASS] [P01] Arsip ada di container sebelum dibuat ulang
+[PASS] [P02] Container dibuat ulang (exit 0)
+[PASS] [P03] SFTP kembali terjangkau (host key tetap, tanpa peringatan)
+[PASS] [P04] Daftar arsip sama persis setelah container dibuat ulang
+[PASS] [P05] Restore dari arsip yang bertahan di container (exit 0)
+===== RESOURCE LIMIT =====
+[PASS] [L01] CPU 0.5, memori 256m, tidak privileged (500000000 268435456 false)
+[PASS] [L02] docker.sock tidak dipasang ke container
+
+RINGKASAN: 22 cek lulus, 1 cek gagal

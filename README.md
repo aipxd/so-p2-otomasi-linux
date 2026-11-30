@@ -397,3 +397,16 @@ Bagian pekerjaan P12:
 | Dokumentasi | README bagian 14 dan 15, `CHANGELOG.md`, dokumen pengumpulan |
 
 Status pada bagian 13 berlaku untuk checkpoint P11.
+
+## 16. P13-P15: Monitoring, Restore, Container, Integrasi
+- Pilihan proyek: A (Backup dan Monitoring Layanan).
+- Modul 1 (monitoring): `monitor.sh` memeriksa layanan dan kapasitas disk. Exit 0/1/10/11.
+- Modul 2 (backup dan restore): `backup.sh` (P11-P12) dan `restore.sh` (exit 0/1/2/3/4/5).
+- Integrasi: `run_pipeline.sh` menjalankan monitor, backup, kirim SFTP, restore, verifikasi. Monitoring gagal berarti backup ditolak (exit 12).
+- Pembagian: host menjalankan script; container `sftp-backup` (image `backup-sftp:1.0`) menjadi server SFTP.
+- Persistensi: volume `backup-data` (arsip) dan `backup-hostkeys` (host key). Network: bridge `backup-net`, port 127.0.0.1:2222 ke 22.
+- Resource limit: `--cpus 0.5 --memory 256m`. Tanpa `--privileged`, tanpa `docker.sock`.
+- Menjalankan: `docker build -t backup-sftp:1.0 docker/`, `./docker/run_container.sh start`, `./run_pipeline.sh`.
+- Verifikasi: `./tests/run_tests_p15.sh`. Bukti ada di `evidence/p15/`.
+- Cleanup dan rollback: `docs/CLEANUP_ROLLBACK_P15.md`.
+- Keterbatasan: server dan klien masih satu VM; jalur checksum berbeda (exit 9) belum punya tes otomatis; path tidak boleh berspasi; belum ada penjadwalan dan rotasi arsip; kunci tanpa passphrase; akses SFTP hanya dari 127.0.0.1.

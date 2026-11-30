@@ -32,3 +32,8 @@ Dasar: tag P2-CHECKPOINT-P11-v01 (commit 324a963).
   file konfigurasi, logging ke `logs/backup.log`, dan exit code 0 sampai 6.
 - `tests/run_tests.sh`: 1 skenario sukses dan 7 skenario gagal, hasil di `evidence/`.
 - README, catatan kontribusi, review `shellcheck`, dan verifikasi reproduksi.
+
+## P15
+- Tambah monitor.sh, restore.sh, run_pipeline.sh.
+- Tambah docker/ (Dockerfile, sshd_config, entrypoint, run_container.sh).
+- Tambah tests/run_tests_p15.sh dan docs/CLEANUP_ROLLBACK_P15.md.

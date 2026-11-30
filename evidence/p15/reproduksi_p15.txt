@@ -1,0 +1,3 @@
+[PASS] [L02] docker.sock tidak dipasang ke container
+
+RINGKASAN: 22 cek lulus, 1 cek gagal

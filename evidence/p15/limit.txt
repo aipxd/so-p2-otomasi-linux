@@ -1,0 +1,1 @@
+CPU(NanoCpus)=500000000 MEM(bytes)=268435456 Privileged=false Mounts=[bind:/home/adibta/p15-keys->/keys] [volume:/var/lib/docker/volumes/backup-data/_data->/home/backupuser/incoming] [volume:/var/lib/docker/volumes/backup-hostkeys/_data->/etc/ssh/hostkeys] 

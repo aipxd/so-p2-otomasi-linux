@@ -1,0 +1,10 @@
+== SEBELUM dibuat ulang ==
+total 0
+== stop dan hapus ==
+sftp-backup
+sftp-backup
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+== SESUDAH dibuat ulang ==
+total 0
+local     backup-data
+local     backup-hostkeys

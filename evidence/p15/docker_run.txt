@@ -1,0 +1,5 @@
+CONTAINER ID   IMAGE             COMMAND                  CREATED          STATUS          PORTS                    NAMES
+c4f3d036a209   backup-sftp:1.0   "/usr/local/bin/entr…"   14 seconds ago   Up 14 seconds   127.0.0.1:2222->22/tcp   sftp-backup
+
+IMAGE             ID             DISK USAGE   CONTENT SIZE   EXTRA
+backup-sftp:1.0   28cf65dcfd3b        132MB         33.5MB   U    

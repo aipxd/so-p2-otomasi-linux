@@ -1,7 +1,7 @@
-[2026-10-30 03:56:11] [INFO] Script dimulai
-[2026-10-30 03:56:11] [INFO] Tidak memakai file konfigurasi
-[2026-10-30 03:56:11] [INFO] Validasi input OK (sumber=/tmp/tmp.BftxfZREgE/sumber, tujuan=/tmp/tmp.BftxfZREgE/hasil_ok)
-[2026-10-30 03:56:11] [INFO] Membuat arsip: /tmp/tmp.BftxfZREgE/hasil_ok/sumber_20261030_035611.tar.gz
-[2026-10-30 03:56:11] [INFO] Arsip berhasil dibuat
-[2026-10-30 03:56:11] [INFO] Verifikasi OK: /tmp/tmp.BftxfZREgE/hasil_ok/sumber_20261030_035611.tar.gz (159 byte)
-[2026-10-30 03:56:11] [INFO] Proses selesai
+[2026-11-30 14:02:51] [INFO] Script dimulai
+[2026-11-30 14:02:51] [INFO] Tidak memakai file konfigurasi
+[2026-11-30 14:02:51] [INFO] Validasi input OK (sumber=/tmp/tmp.n3j3XPWUEJ/sumber, tujuan=/tmp/tmp.n3j3XPWUEJ/hasil_ok)
+[2026-11-30 14:02:51] [INFO] Membuat arsip: /tmp/tmp.n3j3XPWUEJ/hasil_ok/sumber_20261130_140251.tar.gz
+[2026-11-30 14:02:51] [INFO] Arsip berhasil dibuat
+[2026-11-30 14:02:51] [INFO] Verifikasi OK: /tmp/tmp.n3j3XPWUEJ/hasil_ok/sumber_20261130_140251.tar.gz (159 byte)
+[2026-11-30 14:02:51] [INFO] Proses selesai

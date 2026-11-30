@@ -1,0 +1,20 @@
+# sshd_config container SFTP (Proyek 2, P15)
+Port 22
+HostKey /etc/ssh/hostkeys/ssh_host_ed25519_key
+AuthorizedKeysFile /etc/ssh/authorized_keys/%u
+PubkeyAuthentication yes
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin no
+UsePAM no
+AllowUsers backupuser
+LogLevel VERBOSE
+Subsystem sftp internal-sftp
+
+Match User backupuser
+    ChrootDirectory /home/backupuser
+    ForceCommand internal-sftp -u 077
+    AllowTcpForwarding no
+    X11Forwarding no
+    AllowAgentForwarding no
+    PermitTTY no

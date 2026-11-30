@@ -1,0 +1,4 @@
+[2026-11-30 14:23:06] [INFO] Restore dimulai
+[2026-11-30 14:23:06] [INFO] Validasi input OK (arsip=/tmp/rusak.tar.gz, tujuan=/tmp/hasil_restore2)
+[2026-11-30 14:23:06] [ERROR] Arsip rusak atau bukan tar.gz yang valid
+exit: 2

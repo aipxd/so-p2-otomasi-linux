@@ -1,0 +1,5 @@
+[2026-11-30 14:20:42] [INFO] Monitoring dimulai (path=/tmp, batas=90%, layanan=layanan-tidak-ada)
+[2026-11-30 14:20:42] [ERROR] Layanan layanan-tidak-ada: TIDAK aktif
+[2026-11-30 14:20:42] [INFO] Disk /tmp terpakai 0% (batas 90%): OK
+[2026-11-30 14:20:42] [ERROR] Monitoring GAGAL: layanan mati
+exit: 10

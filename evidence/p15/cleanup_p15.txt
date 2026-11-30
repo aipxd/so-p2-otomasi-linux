@@ -1,0 +1,27 @@
+== CLEANUP ==
+sftp-backup
+sftp-backup
+backup-data
+backup-hostkeys
+backup-net
+Untagged: backup-sftp:1.0
+Deleted: sha256:28cf65dcfd3b2ee7517d38bd3eddd97f918e0c8d1f23b3a85b3eee24685de7b6
+Deleted: sha256:386f0c988cc50cb34dd451f4b8ff59cdb6cbeb03a51864890786bd8b3da2bcd5
+Deleted: sha256:4c586910a84d91b650e4d43b9a99f73b811b08585620d6657fa9b1f4546057ec
+Deleted: sha256:3efef46427c0afb76815635c4d86756279fc61134e8f5d1fcf572e92c13b11fd
+Deleted: sha256:94985ae080b34a7be6d82900ab847f8ba24c59b895737f75763369acb63ae788
+Deleted: sha256:67e8090b9a570aa65ceb383449d9973824af5ae34355fbc201d106e02e5fb26a
+Deleted: sha256:a59a2edc40c7041e1325a4ac3a28d20820136a7ea3aaceff8cdc2ac7d2940dd1
+# Host [127.0.0.1]:2222 found: line 8
+/home/adibta/.ssh/known_hosts updated.
+Original contents retained as /home/adibta/.ssh/known_hosts.old
+== sisa resource ==
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+DRIVER    VOLUME NAME
+network backup-net sudah terhapus
+== ROLLBACK konfigurasi ke P12 ==
+cp: cannot stat '/home/adibta/backup.conf.p12.bak': No such file or directory
+[2026-11-30 14:44:49] [INFO] Script dimulai
+[2026-11-30 14:44:49] [INFO] Konfigurasi dimuat dari config/backup.conf
+[2026-11-30 14:44:49] [ERROR] Folder sumber tidak ditemukan: /home/USERNAME/data
+exit backup -r setelah rollback: 2

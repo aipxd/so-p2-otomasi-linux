@@ -1,0 +1,50 @@
+[
+    {
+        "Name": "backup-net",
+        "Id": "2d89fe2757cccdf64a78049c8674da7e9f11132cf85e1b74ead5c2614c1cc487",
+        "Created": "2026-11-30T14:32:36.276464012Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "IPRange": "",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {},
+        "Containers": {
+            "a9f59b3178302886aa4ebe0b5035b056fc803684bb6d0c8fc0b9a61244c15abe": {
+                "Name": "sftp-backup",
+                "EndpointID": "2dfb1830a226140e78711a09161b70108cf095043d698ef9c81192ac4e5e5559",
+                "MacAddress": "22:fe:93:ea:a0:2b",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.18.0.0/16": {
+                        "IPsInUse": 4,
+                        "DynamicIPsAvailable": 65532
+                    }
+                }
+            }
+        }
+    }
+]

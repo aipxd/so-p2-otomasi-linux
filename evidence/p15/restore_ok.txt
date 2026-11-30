@@ -1,0 +1,10 @@
+[2026-11-30 14:22:47] [INFO] Restore dimulai
+[2026-11-30 14:22:47] [ERROR] Opsi -a dan -t wajib diisi
+Pemakaian: ./restore.sh -a arsip.tar.gz -t folder_tujuan [-s folder_sumber_asli] [-l file_log]
+  -a  arsip backup (.tar.gz)
+  -t  folder tujuan restore (harus kosong atau belum ada)
+  -s  folder sumber asli, untuk dibandingkan isinya (opsional)
+  -l  file log tambahan
+Exit: 0 sukses, 1 parameter salah, 2 arsip bermasalah, 3 tujuan bermasalah,
+      4 ekstraksi gagal, 5 verifikasi gagal
+exit: 1
